@@ -1,0 +1,8 @@
+build/
+Output/
+*.emSession
+*.jlink
+.DS_Store
+*.hex
+*.elf
+*.csv

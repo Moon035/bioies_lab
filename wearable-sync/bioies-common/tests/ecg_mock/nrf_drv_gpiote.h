@@ -1,0 +1,1 @@
+/* GPIO events are exercised by the session tests. */

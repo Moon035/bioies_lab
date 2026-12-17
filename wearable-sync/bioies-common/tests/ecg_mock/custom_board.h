@@ -1,0 +1,1 @@
+#define ASTHMA_DEVICE_V0_1_1
